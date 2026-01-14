@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin - Local Food Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Admin Panel </h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="stores.html">Stores</a>
+        <a href="about.html">About</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+</header>
+<div class="box">
+    <h2>Add Category</h2>
+    <input type="text" id="categoryName" placeholder="e.g. Snacks, Meals, Drinks">
+    <button onclick="addCategory()">Add Category</button>
+</div>
+<div class="box">
+    <h2>Add Store</h2>
+    <input type="text" id="storeName" placeholder="Store Name">
+    <input type="text" id="storeAddress" placeholder="Address">
+    <input type="text" id="storeLocation" placeholder="Location / Google Maps link">
+    <select id="storeCategory"></select>
+    <textarea id="storeDesc" placeholder="Description"></textarea>
+    <input type="file" id="storePhoto">
+    <button onclick="addStore()">Add Store</button>
+</div>
+<div id="adminStoreList"></div>
+<script src="js/admin.js"></script>
+</body>
+</html> 
